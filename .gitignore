@@ -1,0 +1,88 @@
+# ==========================================
+# Root & General Exclusions
+# ==========================================
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+
+# Environment Variables (Crucial for Security)
+.env
+.env.*
+!.env.example
+*.env
+
+# Editor & IDE Configs
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# ==========================================
+# Python / FastAPI Backend
+# ==========================================
+# Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+backend/.venv/
+backend/venv/
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Database & Migrations
+*.db
+*.sqlite3
+backend/*.db
+backend/portfolio.db
+!backend/alembic/ # Keep Alembic migrations trackable
+
+# Distribution / Build
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+
+# ==========================================
+# Frontend (React / Vite / Node)
+# ==========================================
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Production Builds
+dist/
+dist-ssr/
+frontend/dist/
+
+# Cache & Local Files
+.npm/
+.eslintcache
+.stylelintcache
+*.local
+
+# Cypress / Playwright test outputs
+cypress/videos/
+cypress/screenshots/
+test-results/
